@@ -84,6 +84,8 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 66 | Longest Substring Without Repeating Characters | String / Sliding Window + HashSet | ✅ | imp
 | Day 67 | Summary Ranges | Array / Interval Grouping | ✅ |
 | Day 68 | Binary Search | Array / Binary Search | ✅ |
+| Day 69 | Reverse Linked List | Linked List / Two Pointers | ✅ |
+
 
 
 
