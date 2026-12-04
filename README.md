@@ -86,6 +86,8 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 68 | Binary Search | Array / Binary Search | ✅ |
 | Day 69 | Reverse Linked List | Linked List / Two Pointers | ✅ |
 | Day 70 | Longest Common Prefix | String / Sorting | ✅ |
+| Day 71 | Single Number | Array, Bit Manipulation | ✅ |
+
 
 
 
