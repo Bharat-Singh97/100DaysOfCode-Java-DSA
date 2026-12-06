@@ -88,6 +88,8 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 70 | Longest Common Prefix | String / Sorting | ✅ |
 | Day 71 | Single Number | Array, Bit Manipulation | ✅ |
 | Day 72 | Plus One | Array, Math | ✅|
+| Day 73 | Best Time to Buy and Sell Stock | Array, Dynamic Programming | ✅ |
+
 
 
 
