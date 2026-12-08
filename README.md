@@ -90,6 +90,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 72 | Plus One | Array, Math | ✅|
 | Day 73 | Best Time to Buy and Sell Stock | Array, Dynamic Programming | ✅ |
 | Day 74 | Repeated Substring Pattern | String, String Matching | ✅ |
+| Day 75 | Minimum Average Difference | Array + Prefix Sum | ✅ |
 
 
 
