@@ -94,6 +94,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 76 | Min Stack | Stack / Two Stacks / Mathematical Encoding | ✅ |
 | Day 77 | Merge Two Sorted Lists | Linked List / Two Pointers / Recursion | ✅ |
 | Day 78 | Linked List Cycle | Linked List / HashSet / Two Pointers / Floyd's Algorithm | ✅ |
+| Day 79 | Count the Digits That Divide a Number | Mathematics / Modulo / Digit Extraction | ✅ |
 
 
 
