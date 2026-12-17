@@ -98,6 +98,8 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 80 | Subtract the Product and Sum of Digits of an Integer | Mathematics / Digit Extraction / Recursion | ✅ |
 | Day 81 | Difference Between Element Sum and Digit Sum  & Find Numbers with Even Number of Digits | Array / Mathematics / Digit Extraction / Digit Counting | ✅ |
 | Day 82 | Arranging Coins  | Mathematics / Loops / Simulation | ✅ |
+| Day 83 | Pass the Pillow  | Mathematics / Simulation / Loops | ✅ |
+| Day 84 | Spiral Matrix  | 2D Array / Matrix / Boundary Traversal / Simulation | ✅ |
 
 
 
