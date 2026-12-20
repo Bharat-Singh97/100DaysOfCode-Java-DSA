@@ -102,6 +102,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 84 | Spiral Matrix  | 2D Array / Matrix / Boundary Traversal / Simulation | ✅ |
 | Day 85 | Matrix Diagonal Sum  | 2D Array / Matrix / Mathematics / Index Manipulation | ✅ |
 | Day 86 | Search a 2D Matrix II (240) | 2D Array / Matrix / Staircase Search / Binary Search | ✅ |
+| Day 87 | Transpose Matrix (867) | 2D Array / Matrix / Transposition / Index Manipulation | ✅ |
 
 
 
