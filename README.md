@@ -103,6 +103,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 85 | Matrix Diagonal Sum  | 2D Array / Matrix / Mathematics / Index Manipulation | ✅ |
 | Day 86 | Search a 2D Matrix II (240) | 2D Array / Matrix / Staircase Search / Binary Search | ✅ |
 | Day 87 | Transpose Matrix (867) | 2D Array / Matrix / Transposition / Index Manipulation | ✅ |
+| Day 88 | Second Largest Element (GFG) & Rotate Image (48) | Array / Single Pass / 2D Matrix / Transpose / Two Pointers / In-place Algorithm | ✅ |
 
 
 
