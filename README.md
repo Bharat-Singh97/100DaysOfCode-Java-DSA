@@ -105,6 +105,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 87 | Transpose Matrix (867) | 2D Array / Matrix / Transposition / Index Manipulation | ✅ |
 | Day 88 | Second Largest Element (GFG) & Rotate Image (48) | Array / Single Pass / 2D Matrix / Transpose / Two Pointers / In-place Algorithm | ✅ |
 | Day 89 | Remove Linked List Elements (203) | Linked List / Node Deletion / Reference Manipulation / In-place Algorithm | ✅ |
+| Day 90 | Insertion Sort List  | Linked List / Insertion Sort / Sorted Insertion / Reference Manipulation / In-place Sorting | ✅ |
 
 
 
