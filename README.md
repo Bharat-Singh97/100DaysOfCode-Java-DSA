@@ -108,6 +108,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 90 | Insertion Sort List  | Linked List / Insertion Sort / Sorted Insertion / Reference Manipulation / In-place Sorting | ✅ |
 | Day 91 | Middle of the Linked List (876) | Linked List / Two-Pass Traversal / Node Counting / Reference Manipulation | ✅ |
 | Day 92 | Remove Nth Node From End of List & Remove Duplicates from Sorted List | Linked List / Node Deletion / Two-Pass Traversal / Single-Pass Traversal / Reference Manipulation / Short-Circuit Evaluation | ✅ |
+| Day 93 | Remove Duplicates from Sorted List II | Linked List / Dummy Node / Two References / Node Deletion / Reference Manipulation / Complexity Analysis | ✅ |
 
 
 
