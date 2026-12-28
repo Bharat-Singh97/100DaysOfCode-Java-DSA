@@ -110,6 +110,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 92 | Remove Nth Node From End of List & Remove Duplicates from Sorted List | Linked List / Node Deletion / Two-Pass Traversal / Single-Pass Traversal / Reference Manipulation / Short-Circuit Evaluation | ✅ |
 | Day 93 | Remove Duplicates from Sorted List II | Linked List / Dummy Node / Two References / Node Deletion / Reference Manipulation / Complexity Analysis | ✅ |
 | Day 94 | Add Two Numbers (2) | Linked List / Dummy Node / Carry Handling / Simultaneous Traversal / Integer Overflow / Dynamic Node Creation | ✅ |
+| Day 95 | Intersection of Two Linked Lists (160) | Linked List / HashSet / Two Pointers / Object Identity / Reference Comparison / Length Alignment | ✅ |
 
 
 
