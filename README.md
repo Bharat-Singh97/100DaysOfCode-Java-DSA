@@ -111,6 +111,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 93 | Remove Duplicates from Sorted List II | Linked List / Dummy Node / Two References / Node Deletion / Reference Manipulation / Complexity Analysis | ✅ |
 | Day 94 | Add Two Numbers (2) | Linked List / Dummy Node / Carry Handling / Simultaneous Traversal / Integer Overflow / Dynamic Node Creation | ✅ |
 | Day 95 | Intersection of Two Linked Lists (160) | Linked List / HashSet / Two Pointers / Object Identity / Reference Comparison / Length Alignment | ✅ |
+| Day 96 | Water Bottles  | Mathematics / Batch Simulation / Division / Modulus / Loop Conditions / Complexity Analysis | ✅ |
 
 
 
