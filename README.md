@@ -112,6 +112,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 94 | Add Two Numbers (2) | Linked List / Dummy Node / Carry Handling / Simultaneous Traversal / Integer Overflow / Dynamic Node Creation | ✅ |
 | Day 95 | Intersection of Two Linked Lists (160) | Linked List / HashSet / Two Pointers / Object Identity / Reference Comparison / Length Alignment | ✅ |
 | Day 96 | Water Bottles  | Mathematics / Batch Simulation / Division / Modulus / Loop Conditions / Complexity Analysis | ✅ |
+| Day 97 | Excel Sheet Column Number  | String / Mathematics / Character Conversion / Bijective Base-26  | ✅ |
 
 
 
