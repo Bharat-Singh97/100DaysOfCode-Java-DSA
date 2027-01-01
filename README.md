@@ -114,6 +114,7 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 | Day 96 | Water Bottles  | Mathematics / Batch Simulation / Division / Modulus / Loop Conditions / Complexity Analysis | ✅ |
 | Day 97 | Excel Sheet Column Number  | String / Mathematics / Character Conversion / Bijective Base-26  | ✅ |
 | Day 98 | Excel Sheet Column Title  | Mathematics / Bijective Base-26 / Character Conversion / StringBuilder / Logarithmic Complexity | ✅ |
+| Day 99 | Base 7  | Mathematics / Number System Conversion / StringBuilder / Method Overloading / Integer Overflow / Logarithmic Complexity | ✅ |
 
 
 
