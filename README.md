@@ -123,6 +123,71 @@ Hi! I'm currently solving LeetCode problems in Java to improve my Data Structure
 
 
 
+---
+
+# 🏆 100 Days of Code - Challenge Completed
+
+![Progress](https://img.shields.io/badge/Progress-100%25-brightgreen)
+![Days](https://img.shields.io/badge/Days-100%2F100-success)
+![Language](https://img.shields.io/badge/Language-Java-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+## Journey Summary
+
+| Property | Details |
+|----------|---------|
+| Challenge | 100 Days of Code |
+| Completed Days | 100/100 |
+| Completion Date | 02 January 2027 |
+| Progress | 100% |
+| Primary Language | Java |
+| Final Problem | Reverse Integer (LeetCode 7) |
+| Status | Completed |
+
+## What I Learned
+
+- Data Structures and Algorithms
+- Java Programming
+- Logical Thinking
+- Problem-Solving Techniques
+- Time and Space Complexity
+- Edge Case Handling
+- Technical Interview Preparation
+- Git and GitHub Documentation
+- Consistency and Self-Discipline
+
+## Next Learning Goals
+
+- Advanced Data Structures and Algorithms
+- Java Collections Framework
+- Spring Boot and Microservices
+- REST APIs and SQL
+- Backend Development Projects
+- System Design
+- Technical Interview Preparation
+
+## Connect With Me
+
+GitHub:
+https://github.com/Bharat-Singh97
+
+Portfolio:
+https://bharat-portfolio-eta.vercel.app/
+
+---
+
+> 100 days completed. A lifetime of learning ahead.
+
+**Author: Bharat Singh Panwar**
+
+---
+
+
+
+
+
+
+
 
 
 
